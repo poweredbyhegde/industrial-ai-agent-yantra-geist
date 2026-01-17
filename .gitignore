@@ -1,0 +1,22 @@
+# Secrets and Credentials
+.env
+.aws/
+secrets.json
+
+# Python Junk
+__pycache__/
+*.pyc
+venv/
+.pytest_cache/
+
+# Mac Junk
+.DS_Store
+
+# Deployment Files (Too big for Git)
+*.zip
+deployment_package/
+
+# Terraform State (Contains Sensitive Info - NEVER COMMIT THIS)
+*.tfstate
+*.tfstate.backup
+.terraform/

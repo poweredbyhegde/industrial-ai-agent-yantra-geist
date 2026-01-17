@@ -27,6 +27,12 @@ A Serverless AI Agent that:
 * Terraform (optional, for infra).
 
 ### 1. Clone the Repo
-```bash
+
 git clone [https://github.com/YOUR_USERNAME/industrial-ai-guardian.git](https://github.com/YOUR_USERNAME/industrial-ai-guardian.git)
 cd industrial-ai-guardian
+
+---
+## 👨‍💻 Connect with Me
+
+This project was built with a lot of coffee and (many) failed CI/CD runs. Find me here:
+[![Portfolio](https://img.shields.io/badge/Portfolio-manoj--hegde.com-7025F5?style=flat&logo=dribbble&logoColor=white)](https://manoj-hegde.com)
